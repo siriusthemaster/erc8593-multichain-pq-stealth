@@ -1,0 +1,14 @@
+node_modules/
+out/
+cache/
+broadcast/
+dist/
+.halmos/
+crytic-export/
+slither-results.json
+*.log
+.env
+.DS_Store
+protocol/sdk/dist/
+protocol/contracts/out/
+protocol/contracts/cache/

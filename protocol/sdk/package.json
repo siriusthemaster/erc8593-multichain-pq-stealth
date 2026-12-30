@@ -1,0 +1,22 @@
+{
+  "name": "@local/erc8593-multichain-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wallet rules for rolling one-time keys across chains, with ML-KEM stealth receive.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "tsx ../scripts/write-vectors.ts && tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@noble/curves": "1.9.8",
+    "@noble/hashes": "1.8.2",
+    "@noble/post-quantum": "0.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
